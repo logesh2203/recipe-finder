@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorites | FlavorFind</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-top">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Home</a>
+            <h1><i class="fa-solid fa-heart"></i> Favorites</h1>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark/Light Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <section class="results-section">
+            <div class="favorites-header">
+                <h2>Saved Recipes</h2>
+                <button id="clear-favorites" class="text-btn danger">Clear All</button>
+            </div>
+            <div id="favorites-grid" class="recipe-grid">
+                </div>
+            <div id="no-favorites-message" class="empty-state hidden">
+                <i class="fa-solid fa-book-open"></i>
+                <p>You haven't saved any recipes yet.</p>
+                <a href="index.html" class="btn primary-btn">Explore Recipes</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/favorites.js"></script>
+</body>
+</html>

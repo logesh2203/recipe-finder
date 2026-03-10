@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFind | Recipe Explorer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-top">
+            <h1><i class="fa-solid fa-utensils"></i> FlavorFind</h1>
+            <div class="header-actions">
+                <a href="favorites.html" class="nav-btn" aria-label="Go to Favorites"><i class="fa-solid fa-heart"></i> Favorites</a>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark/Light Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <div class="search-box">
+                <select id="search-type" aria-label="Search Type">
+                    <option value="name">By Name</option>
+                    <option value="ingredient">By Ingredient</option>
+                </select>
+                <input type="text" id="search-input" placeholder="Search delicious recipes...">
+                <button id="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+
+        <nav class="category-nav">
+            <button class="category-btn active" data-category="Indian">Indian</button>
+            <button class="category-btn" data-category="Tamil Nadu">Tamil Nadu</button>
+            <button class="category-btn" data-category="Snacks">Snacks</button>
+            <button class="category-btn" data-category="World">World Foods</button>
+        </nav>
+    </header>
+
+    <main class="app-main">
+        <section class="results-section">
+            <h2 id="results-title">Discover Indian Recipes</h2>
+            <div id="recipe-grid" class="recipe-grid">
+                <div class="loading-spinner hidden">Loading recipes...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
